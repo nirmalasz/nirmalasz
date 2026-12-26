@@ -38,6 +38,6 @@ I love exploring:
 
 ## 📫 Let's Connect
 - **LinkedIn**: [Nirmala on LinkedIn](https://www.linkedin.com/in/nirmala-sari-zahiroh-89a5b5322/)  
-- **Website**: _coming soon_  
+- **Website**: [Nir's Website](nirmalasari.tech)
 - **Email**: nirmalawilujeng@gmail.com
 
